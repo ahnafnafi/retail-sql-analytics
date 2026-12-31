@@ -1,0 +1,98 @@
+{
+  "checks": {
+    "raw_rows": 541909,
+    "clean_rows": 531168,
+    "net_revenue": 9770919.709999999,
+    "customers": 4361,
+    "mistaken_orders_removed": 2,
+    "revenue_without_customer_id_pct": 15.407380519760714,
+    "returns_pct_of_gross": 2.302210777754114
+  },
+  "win_back": {
+    "customers": 101,
+    "past_spend": 200233.0,
+    "share_of_revenue_pct": 2.0492748476386775
+  },
+  "retention": {
+    "back_next_month_pct_new_2011": 19.74068071312804,
+    "back_next_month_pct_dec_2010_mostly_existing": 36.53846153846154
+  },
+  "concentration": [
+    {
+      "tenth": 1,
+      "customers": 432,
+      "average_spend": 11509.0,
+      "share_pct": 60.1,
+      "running_share_pct": 60.1
+    },
+    {
+      "tenth": 2,
+      "customers": 432,
+      "average_spend": 2609.0,
+      "share_pct": 13.6,
+      "running_share_pct": 73.7
+    },
+    {
+      "tenth": 3,
+      "customers": 432,
+      "average_spend": 1616.0,
+      "share_pct": 8.4,
+      "running_share_pct": 82.2
+    },
+    {
+      "tenth": 4,
+      "customers": 432,
+      "average_spend": 1089.0,
+      "share_pct": 5.7,
+      "running_share_pct": 87.9
+    },
+    {
+      "tenth": 5,
+      "customers": 432,
+      "average_spend": 765.0,
+      "share_pct": 4.0,
+      "running_share_pct": 91.9
+    },
+    {
+      "tenth": 6,
+      "customers": 432,
+      "average_spend": 563.0,
+      "share_pct": 2.9,
+      "running_share_pct": 94.8
+    },
+    {
+      "tenth": 7,
+      "customers": 432,
+      "average_spend": 399.0,
+      "share_pct": 2.1,
+      "running_share_pct": 96.9
+    },
+    {
+      "tenth": 8,
+      "customers": 432,
+      "average_spend": 295.0,
+      "share_pct": 1.5,
+      "running_share_pct": 98.4
+    },
+    {
+      "tenth": 9,
+      "customers": 432,
+      "average_spend": 195.0,
+      "share_pct": 1.0,
+      "running_share_pct": 99.5
+    },
+    {
+      "tenth": 10,
+      "customers": 432,
+      "average_spend": 103.0,
+      "share_pct": 0.5,
+      "running_share_pct": 100.0
+    }
+  ],
+  "second_order": {
+    "new_customers": 1934.0,
+    "back_in_30d_pct": 14.0,
+    "back_in_90d_pct": 40.6,
+    "back_in_180d_pct": 62.4
+  }
+}
